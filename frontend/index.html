@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Weather Lookup</h1>
+      <form id="weather-form">
+        <input
+          id="city-input"
+          type="text"
+          placeholder="Enter city name"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="submit-btn">Search</button>
+      </form>
+      <div id="error-msg" hidden></div>
+      <div id="results" hidden>
+        <h2 id="result-city"></h2>
+        <p id="result-condition"></p>
+        <p id="result-temp"></p>
+        <p id="result-feels"></p>
+        <p id="result-humidity"></p>
+        <p id="result-wind"></p>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
