@@ -6,7 +6,12 @@
 
 ## Prerequisites
 
-<CONTRIBUTING_SETUP_NOTES>
+Node.js 22 is required.
+
+```bash
+npm install
+cp .env.example .env   # if present
+```
 
 ---
 
@@ -25,8 +30,8 @@
 
 ## Branch Conventions
 
-| Prefix    | Purpose            | Example                                   |
-| --------- | ------------------ | ----------------------------------------- |
+| Prefix    | Purpose            | Example                        |
+| --------- | ------------------ | ------------------------------ |
 | `feat/`   | New features       | `feat/WA-42-user-auth`         |
 | `fix/`    | Bug fixes          | `fix/WA-51-login-redirect`     |
 | `hotfix/` | Production patches | `hotfix/WA-99-session-timeout` |
@@ -60,11 +65,11 @@ Refs: WA-XXX
 
 Run these before opening a PR:
 
-| Gate  | Backend                  | Frontend                 |
-| ----- | ------------------------ | ------------------------ |
-| Tests | `<TEST_COMMAND_BE>`      | `<TEST_COMMAND_FE>`      |
-| Lint  | `<LINT_COMMAND_BE>`      | `<LINT_COMMAND_FE>`      |
-| Types | `<TYPECHECK_COMMAND_BE>` | `<TYPECHECK_COMMAND_FE>` |
+| Gate  | Command        |
+| ----- | -------------- |
+| Tests | `node --test`  |
+| Lint  | `npm run lint` |
+| Types | N/A            |
 
 All gates must pass before merge.
 
@@ -84,12 +89,12 @@ All gates must pass before merge.
 
 If this project uses [evolv-coder-kit](https://github.com/evolvconsulting/evolv-coder-kit), these slash commands streamline the workflow:
 
-| Command                               | Purpose                                    |
-| ------------------------------------- | ------------------------------------------ |
-| `/<PK>:design-feature <desc>`         | Design a feature (research, design, tasks) |
-| `/<PK>:dev-feature WA-XXX` | Implement all tasks under an epic          |
-| `/<PK>:dev-task WA-XXX`    | Implement a single task (TDD)              |
-| `/<PK>:validate-quality`              | Run all quality gates                      |
+| Command                       | Purpose                                    |
+| ----------------------------- | ------------------------------------------ |
+| `/<PK>:design-feature <desc>` | Design a feature (research, design, tasks) |
+| `/<PK>:dev-feature WA-XXX`    | Implement all tasks under an epic          |
+| `/<PK>:dev-task WA-XXX`       | Implement a single task (TDD)              |
+| `/<PK>:validate-quality`      | Run all quality gates                      |
 
 > Full workflow details: [development-workflow.md](development-workflow.md)
 
