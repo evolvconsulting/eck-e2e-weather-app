@@ -1,0 +1,19 @@
+{
+  "name": "weather-app",
+  "version": "0.1.0",
+  "description": "A full-stack weather app with Express.js backend and HTML frontend",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "test": "node --test 'backend/test/**/*.test.js'",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "supertest": "^7.0.0"
+  }
+}
