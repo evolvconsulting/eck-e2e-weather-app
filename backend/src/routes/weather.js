@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { getWeather } from "../services/weatherService.js";
+import { weatherData } from "../data/weatherStub.js";
 
 const router = Router();
 const CITY_RE = /^[a-zA-Z\s'-]{1,64}$/;
@@ -11,7 +11,7 @@ router.get("/api/weather/:city", (req, res, next) => {
     return next(err);
   }
   const city = raw.trim().toLowerCase();
-  const record = getWeather(city);
+  const record = weatherData.get(city);
   if (!record) {
     const err = Object.assign(new Error(`No weather data for city: '${raw}'`), {
       status: 404,
