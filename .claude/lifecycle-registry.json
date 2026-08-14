@@ -1,7 +1,141 @@
 {
-  "schema_version": 6,
+  "schema_version": 7,
   "migration_complete": true,
-  "project_key": null,
-  "next_id": 1,
-  "features": {}
+  "project_key": "WA",
+  "next_id": 6,
+  "features": {
+    "FEAT-1": {
+      "created_at": "2026-08-14T14:53:54.950Z",
+      "updated_at": "2026-08-14T14:54:03.213Z",
+      "branch": null,
+      "issue_number": null,
+      "first_started_at": null,
+      "archived_at": null,
+      "priority": null,
+      "steps": {
+        "spec": {
+          "status": "pending",
+          "started_at": null,
+          "completed_at": null,
+          "gate_verdict": null,
+          "gate_verdict_at": null,
+          "gate_artifact": null,
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": null
+        },
+        "design": {
+          "status": "pending",
+          "started_at": null,
+          "completed_at": null,
+          "gate_verdict": null,
+          "gate_verdict_at": null,
+          "gate_artifact": null,
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": null
+        },
+        "develop": {
+          "status": "pending",
+          "started_at": null,
+          "completed_at": null,
+          "gate_verdict": null,
+          "gate_verdict_at": null,
+          "gate_artifact": null,
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": null
+        },
+        "validate": {
+          "status": "pending",
+          "started_at": null,
+          "completed_at": null,
+          "gate_verdict": null,
+          "gate_verdict_at": null,
+          "gate_artifact": null,
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": null
+        },
+        "deploy": {
+          "status": "pending",
+          "started_at": null,
+          "completed_at": null,
+          "gate_verdict": null,
+          "gate_verdict_at": null,
+          "gate_artifact": null,
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": null
+        }
+      }
+    },
+    "WA-5": {
+      "created_at": "2026-08-14T14:54:35.057Z",
+      "updated_at": "2026-08-14T15:21:52.504Z",
+      "branch": "feat/WA-5-weather-lookup",
+      "issue_number": 13,
+      "first_started_at": "2026-08-14T14:56:10.235Z",
+      "archived_at": null,
+      "priority": null,
+      "steps": {
+        "spec": {
+          "status": "done",
+          "started_at": "2026-08-14T14:56:10.235Z",
+          "completed_at": "2026-08-14T15:05:10.679Z",
+          "gate_verdict": "PASS",
+          "gate_verdict_at": "2026-08-14T15:05:10.679Z",
+          "gate_artifact": "docs/features/WA-5-weather-lookup/SPEC-REVIEW.md",
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": "9efbf327"
+        },
+        "design": {
+          "status": "done",
+          "started_at": "2026-08-14T15:06:45.910Z",
+          "completed_at": "2026-08-14T15:15:01.801Z",
+          "gate_verdict": "PASS",
+          "gate_verdict_at": "2026-08-14T15:15:01.801Z",
+          "gate_artifact": "--note",
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": "a8b9527a"
+        },
+        "develop": {
+          "status": "done",
+          "started_at": "2026-08-14T15:14:57.665Z",
+          "completed_at": "2026-08-14T15:21:52.489Z",
+          "gate_verdict": "PASS",
+          "gate_verdict_at": "2026-08-14T15:21:52.487Z",
+          "gate_artifact": "--artifact",
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": "659d1894"
+        },
+        "validate": {
+          "status": "pending",
+          "started_at": null,
+          "completed_at": null,
+          "gate_verdict": null,
+          "gate_verdict_at": null,
+          "gate_artifact": null,
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": null
+        },
+        "deploy": {
+          "status": "pending",
+          "started_at": null,
+          "completed_at": null,
+          "gate_verdict": null,
+          "gate_verdict_at": null,
+          "gate_artifact": null,
+          "forced_at": null,
+          "forced_reason": null,
+          "started_by_session": null
+        }
+      },
+      "plan_mode_at": "2026-08-14T15:06:37.216Z"
+    }
+  }
 }
