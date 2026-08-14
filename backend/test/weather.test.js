@@ -63,6 +63,7 @@ describe("Weather endpoint", () => {
       "content-type must include application/problem+json",
     );
     assert.equal(res.body.status, 404);
+    assert.equal(res.body.type, "/problems/resource-not-found");
     assert.ok(res.body.detail, "detail is non-empty");
   });
 });
