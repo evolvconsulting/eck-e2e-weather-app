@@ -72,7 +72,7 @@
     },
     "WA-5": {
       "created_at": "2026-08-14T14:54:35.057Z",
-      "updated_at": "2026-08-14T15:15:01.801Z",
+      "updated_at": "2026-08-14T15:21:52.504Z",
       "branch": "feat/WA-5-weather-lookup",
       "issue_number": 13,
       "first_started_at": "2026-08-14T14:56:10.235Z",
@@ -102,12 +102,12 @@
           "started_by_session": "a8b9527a"
         },
         "develop": {
-          "status": "active",
+          "status": "done",
           "started_at": "2026-08-14T15:14:57.665Z",
-          "completed_at": null,
-          "gate_verdict": null,
-          "gate_verdict_at": null,
-          "gate_artifact": null,
+          "completed_at": "2026-08-14T15:21:52.489Z",
+          "gate_verdict": "PASS",
+          "gate_verdict_at": "2026-08-14T15:21:52.487Z",
+          "gate_artifact": "--artifact",
           "forced_at": null,
           "forced_reason": null,
           "started_by_session": "659d1894"
